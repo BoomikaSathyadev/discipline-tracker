@@ -29,7 +29,7 @@ const habits = [
   { key: 'limitedSocialMedia' as const, label: 'Limited social media' },
   { key: 'readBook' as const,           label: 'Read a book' },
   { key: 'followedRoutine' as const,    label: 'Followed my routine' },
-  { key: 'drankWater' as const,         label: 'Drank 2–2.5L Water' },
+  { key: 'drankWater' as const,         label: 'Drank 2L water' },
   { key: 'noAddedSugar' as const,       label: 'No Added Sugar' },
 ];
 
